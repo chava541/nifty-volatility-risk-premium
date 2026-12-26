@@ -1,0 +1,14 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+
+# Market data is not distributed with this repository
+data/
+cache/
+output/
+option_metadata_cache.csv
+/trade_log.csv

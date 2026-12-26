@@ -1,0 +1,4 @@
+Test period,Train end,Chosen params,Train net P&L,OOS trades,OOS net P&L,OOS win rate
+2024 H2,2024-06-30,"cheap_vol_threshold=-0.02, expensive_vol_threshold=0.02, low_iv_percentile=20.0, high_iv_percentile=80.0",-18478.190004675,10,-1386.4856748175011,0.6
+2025 H1,2024-12-31,"cheap_vol_threshold=-0.03, expensive_vol_threshold=0.03, low_iv_percentile=20.0, high_iv_percentile=80.0",-18118.412014055,10,18681.149208054994,0.8
+2025 H2,2025-06-30,"cheap_vol_threshold=-0.02, expensive_vol_threshold=0.02, low_iv_percentile=20.0, high_iv_percentile=80.0",3698.624760662493,0,,

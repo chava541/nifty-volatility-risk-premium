@@ -1,0 +1,4 @@
+Regime,Observations,Share of days,Trades,Win rate,Avg P&L,Total P&L
+Cheap vol (long straddle),20,0.04201680672268908,5,0.6,-503.87909849900007,-2519.3954924950003
+Expensive vol (short strangle),55,0.11554621848739496,24,0.625,-763.0779174830205,-18313.870019592494
+Neutral (no trade),401,0.842436974789916,0,,,0.0

@@ -1,0 +1,20 @@
+Metric,Strategy
+Initial capital,"INR 1,000,000"
+Final capital,"INR 979,167"
+Total return,-2.08%
+CAGR,-1.10%
+Annualised volatility,3.39%
+Sharpe ratio,-0.31
+Sortino ratio,-0.09
+Max drawdown,"-5.33% (INR -53,275)"
+Calmar ratio,-0.21
+Win rate,62.07%
+Profit factor,0.80
+Number of trades,29
+Average trade,INR -718
+Median trade,"INR 2,102"
+Best / worst trade,"INR 9,889 / INR -26,587"
+Average holding period,"4.2 days (6,217 minutes)"
+Gross P&L,"INR -15,936"
+Transaction costs,"INR 4,897"
+Costs as share of gross,30.7%
